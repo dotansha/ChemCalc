@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChemCalc moved to MolarBench</title>
+  <meta name="robots" content="noindex,follow" />
+  <script>
+    (function () {
+      var path = window.location.pathname || "/";
+      var suffix = path.replace(/^\/ChemCalc/, "");
+      if (!suffix || suffix === "/404.html") {
+        suffix = "/";
+      }
+      if (suffix === "/") {
+        window.location.replace("https://dotansha.github.io/MolarBench/" + window.location.search + window.location.hash);
+        return;
+      }
+      window.location.replace("https://dotansha.github.io/MolarBench" + suffix + window.location.search + window.location.hash);
+    })();
+  </script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 3rem 1.25rem;
+      line-height: 1.6;
+      color: #1f2937;
+    }
+    h1 { color: #1d4ed8; }
+    a { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <h1>ChemCalc moved to MolarBench</h1>
+  <p>If you are not redirected automatically, open <a href="https://dotansha.github.io/MolarBench/">MolarBench</a>.</p>
+</body>
+</html>
